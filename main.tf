@@ -21,11 +21,5 @@ resource "azurerm_virtual_network" "Main_VNET" {
 
   
 }
-/*
-resource "azurerm_subnet" "subnet1" {
-  name = "subnet1"
-  virtual_network_name = azurerm_virtual_network.Main_VNET.name
-  resource_group_name = var.resource_group_name
-  address_prefixes = [ "10.0.1.0/24" ]
-}
-*/
+
+
